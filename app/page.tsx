@@ -263,7 +263,7 @@ export default function CookinFlipsHome() {
                 </div>
               </div>
               <p className="text-white/60 text-sm mb-4">
-                CEO & Founder of CookinFlips. Creator of SaintSal™ AI. US Patent #10,290,222. Former Goldman Sachs & JP Morgan. $1.4M+ personally invested.
+                CEO & Founder of CookinFlips. Founder & CEO of SaintSal™ (Saint Vision, Inc.) and creator of SaintSal™ AI. Previously in wealth management at JPMorgan Chase, Wells Fargo Advisors and Oppenheimer & Co. $1.4M+ personally invested.
               </p>
               <div className="flex gap-2">
                 <a href="mailto:ryan@saintsal.ai" className="px-4 py-2 bg-gold text-black font-semibold rounded-lg text-sm hover:bg-gold/90 transition">
